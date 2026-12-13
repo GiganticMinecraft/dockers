@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1
-FROM mikefarah/yq:4.54.3 as yq
+FROM mikefarah/yq:4.55.1 as yq
 FROM eclipse-temurin:17.0.21.1_2-jdk-noble
 
 RUN \
